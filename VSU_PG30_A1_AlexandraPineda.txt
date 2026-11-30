@@ -1,0 +1,15 @@
+SHOOTING RANGE:
+
+GIT REPO: https://github.com/Dunkelalexa/PG30_Alexandra_Pineda_ShootingRange.git
+
+
+------------------------------------------------------------
+HOW TO PLAY
+------------------------------------------------------------
+1. Open the project. The map Lvl_ShootingRange opens by default.
+2. Press Play
+3. Walk up to the green button and press E
+4. Pick up the pistol.
+
+WIN:  Shoot every enemy target.
+LOSE: Shoot a single civilian.
